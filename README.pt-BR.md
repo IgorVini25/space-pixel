@@ -39,6 +39,9 @@ Ou de dentro de uma sessão do Claude Code no terminal:
 
 Depois recarregue o VS Code (`Developer: Reload Window`) ou reinicie o app. O jogo começa em inglês: com a nave parada, clique em **🌐 Português**.
 
+> [!NOTE]
+> **Sobre o aviso na instalação.** O Claude Code pode dizer que um hook "may approve or rewrite every tool call" (pode aprovar ou reescrever chamadas de ferramentas) e que "couldn't check what this hook does" (não conseguiu verificar o que ele faz). Isso aparece quando ele não consegue analisar o código de um plugin. O space-pixel não mexe em ferramentas nem em permissões. Ele só acompanha [quatro eventos](hooks/register.tsx): início da sessão, envio do prompt, fim da resposta e desenho da área acima do prompt. Ele não lê nem altera o que você digita.
+
 <h2 align="center">O que dá para encontrar</h2>
 
 <table align="center">

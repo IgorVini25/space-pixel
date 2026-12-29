@@ -39,6 +39,9 @@ Or from inside a Claude Code terminal session:
 
 Then reload VS Code (`Developer: Reload Window`) or restart the app.
 
+> [!NOTE]
+> **About the install warning.** Claude Code may say that a hook "may approve or rewrite every tool call" and that it "couldn't check what this hook does". It shows this when it cannot analyse a plugin's code. space-pixel does not touch tools or permissions. It only listens for [four events](hooks/register.tsx): session start, prompt sent, end of the reply, and drawing the area above the prompt. It does not read or change what you type.
+
 <h2 align="center">What is out there</h2>
 
 <table align="center">
