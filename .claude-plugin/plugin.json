@@ -1,0 +1,13 @@
+{
+  "name": "space-pixel",
+  "version": "0.5.0",
+  "description": "Pixel art shuttle above the Claude Code prompt: it travels past real stars, planets and galaxies while Claude works, and parks at one when Claude stops. English and Portuguese.",
+  "license": "MIT",
+  "keywords": [
+    "game",
+    "space",
+    "pixel-art",
+    "astronomy",
+    "idle"
+  ]
+}

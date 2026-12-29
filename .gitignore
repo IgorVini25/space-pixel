@@ -1,0 +1,5 @@
+__pycache__/
+.claude-plugin/types/
+.claude/
+.env*
+*.log

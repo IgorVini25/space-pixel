@@ -1,0 +1,14 @@
+{
+  "name": "space-idle",
+  "owner": {
+    "name": "IgorVini25"
+  },
+  "description": "An idle space exploration game for Claude Code",
+  "plugins": [
+    {
+      "name": "space-pixel",
+      "source": "./",
+      "description": "Pixel art shuttle above the Claude Code prompt: it travels past real stars, planets and galaxies while Claude works, and parks at one when Claude stops. English and Portuguese."
+    }
+  ]
+}
